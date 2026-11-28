@@ -1,0 +1,41 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{
+  body{@apply bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 antialiased font-sans text-[15px] leading-relaxed}
+  h1, h2, h3 {
+  @apply tracking-tight;
+}
+  h1{@apply font-extrabold leading-tight}
+}
+/* Urdu script reads best in Naskh with a little more line height */
+html[lang='ur'] body, html[lang='ur'] h1, html[lang='ur'] h2, html[lang='ur'] b{font-family:'Noto Naskh Arabic','Inter',system-ui,sans-serif}
+html[lang='ur'] body{line-height:1.9}
+@layer components{
+  .glass{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.7);
+    box-shadow:0 10px 30px rgba(20,33,61,.18),inset 0 1px 0 rgba(255,255,255,.8);
+    -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%)}
+  .dark .glass{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);
+    box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.15)}
+  .glass-active{background:rgba(214,40,40,.14);border:1px solid rgba(214,40,40,.35);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}
+  .dark .glass-active{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+}
+
+@keyframes fade-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(-6px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes cookie-in{from{transform:translateY(110%)}to{transform:none}}
+@keyframes cookie-out{from{transform:none}to{transform:translateY(120%)}}
+.animate-fade-up{animation:fade-up .45s cubic-bezier(.2,.7,.2,1) both}
+.animate-pop{animation:pop .18s ease-out both}
+.animate-sheet{animation:sheet .32s cubic-bezier(.2,.8,.2,1) both}
+.animate-fade{animation:fade .2s ease both}
+.animate-cookie-in{animation:cookie-in .5s cubic-bezier(.2,.8,.2,1) both}
+.animate-cookie-out{animation:cookie-out .4s cubic-bezier(.5,0,.8,.4) both}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Map page height: the page itself never scrolls. On a phone the floating bottom bar (~5.75rem) sits under the map, not over it. */
+:root{--hdr:3.75rem}
+.map-h{height:calc(100vh - var(--hdr) - 6.75rem - env(safe-area-inset-bottom,0px));height:calc(100dvh - var(--hdr) - 6.75rem - env(safe-area-inset-bottom,0px))}
+@media (min-width:768px){.map-h{height:calc(100vh - var(--hdr) - 1.5rem);height:calc(100dvh - var(--hdr) - 1.5rem)}}

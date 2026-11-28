@@ -1,0 +1,169 @@
+{
+ "routes": [
+  {
+   "route_code": "R1",
+   "route_name": "Khokrapar to Dockyard",
+   "transport_type": "red_bus",
+   "origin_name": "Khokhrapar",
+   "destination_name": "Dockyard",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 118
+  },
+  {
+   "route_code": "R2",
+   "route_name": "Power House to Indus Hospital",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Indus Hospital",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 116
+  },
+  {
+   "route_code": "R3",
+   "route_name": "Power House to Nasir Jump",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Nasir Jump",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 125
+  },
+  {
+   "route_code": "R4",
+   "route_name": "Power House to Keamari",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Keamari",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 101
+  },
+  {
+   "route_code": "R8",
+   "route_name": "Yousuf Goth to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Yousuf Goth",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 54
+  },
+  {
+   "route_code": "R9",
+   "route_name": "Gulshan e Hadeed to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Gulshan e Hadeed",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 180
+  },
+  {
+   "route_code": "R10",
+   "route_name": "Numaish Chowrangi to Ibrahim Hyderi",
+   "transport_type": "red_bus",
+   "origin_name": "Numaish",
+   "destination_name": "Ibrahim Hyderi",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 123
+  },
+  {
+   "route_code": "R11",
+   "route_name": "Miran Nakka to Shireen Jinnah Colony",
+   "transport_type": "red_bus",
+   "origin_name": "Miran Nakka",
+   "destination_name": "Shireen Jinnah Colony",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 63
+  },
+  {
+   "route_code": "R12",
+   "route_name": "Naddi Kinara to Lucky Star",
+   "transport_type": "red_bus",
+   "origin_name": "Naddi Kinara",
+   "destination_name": "Lucky Star Saddar",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 133
+  },
+  {
+   "route_code": "R13",
+   "route_name": "Hawksbay to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Hawksbay",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 59
+  },
+  {
+   "route_code": "EV-1",
+   "route_name": "Malir Cantt to Dolmen Mall Clifton",
+   "transport_type": "ev_bus",
+   "origin_name": "CMH Malir Cantt",
+   "destination_name": "Dolmen Mall",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 120
+  },
+  {
+   "route_code": "EV-2",
+   "route_name": "Bahria Town to Malir Halt",
+   "transport_type": "ev_bus",
+   "origin_name": "Bahria Town",
+   "destination_name": "Malir Halt",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 110
+  },
+  {
+   "route_code": "EV-3",
+   "route_name": "Malir Cantt Check Post 5 to Numaish",
+   "transport_type": "ev_bus",
+   "origin_name": "Malir Cantt Check Post 5",
+   "destination_name": "Numaish",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 78
+  },
+  {
+   "route_code": "EV-4",
+   "route_name": "Bahria Town to Ayesha Manzil",
+   "transport_type": "ev_bus",
+   "origin_name": "Bahria Town",
+   "destination_name": "Ayesha Manzil",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 117
+  },
+  {
+   "route_code": "EV-5",
+   "route_name": "DHA City to Sohrab Goth",
+   "transport_type": "ev_bus",
+   "origin_name": "DHA City",
+   "destination_name": "Sohrab Goth",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "estimated_duration_minutes": 132
+  }
+ ]
+}

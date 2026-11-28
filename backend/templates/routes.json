@@ -1,0 +1,1 @@
+{"routes": [{"route_code": "EXAMPLE-1", "route_name": "Example only - replace with verified data", "transport_type": "red_bus", "origin_name": "Origin terminal", "destination_name": "Destination terminal", "direction": "outbound", "estimated_duration_minutes": 60, "service_status": "active", "data_verified": false}]}

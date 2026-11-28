@@ -1,0 +1,3505 @@
+{
+ "routes": [
+  {
+   "route_code": "R1",
+   "route_name": "Khokrapar to Dockyard",
+   "transport_type": "red_bus",
+   "origin_name": "Khokhrapar",
+   "destination_name": "Dockyard",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 118
+  },
+  {
+   "route_code": "R2",
+   "route_name": "Power House to Indus Hospital",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Indus Hospital",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 116
+  },
+  {
+   "route_code": "R3",
+   "route_name": "Power House to Nasir Jump",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Nasir Jump",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": "Temporary change in service",
+   "estimated_duration_minutes": 125
+  },
+  {
+   "route_code": "R4",
+   "route_name": "Power House to Keamari",
+   "transport_type": "red_bus",
+   "origin_name": "Power House",
+   "destination_name": "Keamari",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 101
+  },
+  {
+   "route_code": "R8",
+   "route_name": "Yousuf Goth to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Yousuf Goth",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 54
+  },
+  {
+   "route_code": "R9",
+   "route_name": "Gulshan e Hadeed to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Gulshan e Hadeed",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 180
+  },
+  {
+   "route_code": "R10",
+   "route_name": "Numaish Chowrangi to Ibrahim Hyderi",
+   "transport_type": "red_bus",
+   "origin_name": "Numaish",
+   "destination_name": "Ibrahim Hyderi",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 123
+  },
+  {
+   "route_code": "R11",
+   "route_name": "Miran Nakka to Shireen Jinnah Colony",
+   "transport_type": "red_bus",
+   "origin_name": "Miran Nakka",
+   "destination_name": "Shireen Jinnah Colony",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 63
+  },
+  {
+   "route_code": "R12",
+   "route_name": "Naddi Kinara to Lucky Star",
+   "transport_type": "red_bus",
+   "origin_name": "Naddi Kinara",
+   "destination_name": "Lucky Star Saddar",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 133
+  },
+  {
+   "route_code": "R13",
+   "route_name": "Hawksbay to Tower",
+   "transport_type": "red_bus",
+   "origin_name": "Hawksbay",
+   "destination_name": "Tower",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 59
+  },
+  {
+   "route_code": "EV-1",
+   "route_name": "Malir Cantt to Dolmen Mall Clifton",
+   "transport_type": "ev_bus",
+   "origin_name": "CMH Malir Cantt",
+   "destination_name": "Dolmen Mall",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 120
+  },
+  {
+   "route_code": "EV-2",
+   "route_name": "Bahria Town to Malir Halt",
+   "transport_type": "ev_bus",
+   "origin_name": "Bahria Town",
+   "destination_name": "Malir Halt",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 110
+  },
+  {
+   "route_code": "EV-3",
+   "route_name": "Malir Cantt Check Post 5 to Numaish",
+   "transport_type": "ev_bus",
+   "origin_name": "Malir Cantt Check Post 5",
+   "destination_name": "Numaish",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 78
+  },
+  {
+   "route_code": "EV-4",
+   "route_name": "Bahria Town to Ayesha Manzil",
+   "transport_type": "ev_bus",
+   "origin_name": "Bahria Town",
+   "destination_name": "Ayesha Manzil",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 117
+  },
+  {
+   "route_code": "EV-5",
+   "route_name": "DHA City to Sohrab Goth",
+   "transport_type": "ev_bus",
+   "origin_name": "DHA City",
+   "destination_name": "Sohrab Goth",
+   "direction": "outbound",
+   "service_status": "active",
+   "data_verified": true,
+   "note": null,
+   "estimated_duration_minutes": 132
+  }
+ ],
+ "stops": [
+  {
+   "stop_code": "KHOKHRAPAR",
+   "stop_name": "Khokhrapar",
+   "latitude": 24.87,
+   "longitude": 67.225,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SAUDABAD-CHOWRANGI",
+   "stop_name": "Saudabad Chowrangi",
+   "latitude": 24.878,
+   "longitude": 67.213,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "RCD-GROUND",
+   "stop_name": "RCD Ground",
+   "latitude": 24.883,
+   "longitude": 67.204,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KALABOARD",
+   "stop_name": "Kalaboard",
+   "latitude": 24.888,
+   "longitude": 67.193,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-HALT",
+   "stop_name": "Malir Halt",
+   "latitude": 24.893,
+   "longitude": 67.183,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "COLONY-GATE",
+   "stop_name": "Colony Gate",
+   "latitude": 24.9,
+   "longitude": 67.155,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NATA-KHAN-BRIDGE",
+   "stop_name": "Nata Khan Bridge",
+   "latitude": 24.898,
+   "longitude": 67.142,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DRIGH-ROAD-STATION",
+   "stop_name": "Drigh Road Station",
+   "latitude": 24.894,
+   "longitude": 67.129,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PAF-BASE-FAISAL",
+   "stop_name": "PAF Base Faisal",
+   "latitude": 24.885,
+   "longitude": 67.115,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LAAL-KOTHI",
+   "stop_name": "Laal Kothi",
+   "latitude": 24.878,
+   "longitude": 67.098,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KARSAZ",
+   "stop_name": "Karsaz",
+   "latitude": 24.871,
+   "longitude": 67.078,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NURSERY",
+   "stop_name": "Nursery",
+   "latitude": 24.864,
+   "longitude": 67.063,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "FTC",
+   "stop_name": "FTC",
+   "latitude": 24.859,
+   "longitude": 67.048,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "REGENT-PLAZA",
+   "stop_name": "Regent Plaza",
+   "latitude": 24.853,
+   "longitude": 67.033,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "METROPOLE",
+   "stop_name": "Metropole",
+   "latitude": 24.85,
+   "longitude": 67.026,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "FAWWARA-CHOWK",
+   "stop_name": "Fawwara Chowk",
+   "latitude": 24.849,
+   "longitude": 67.021,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ARTS-COUNCIL",
+   "stop_name": "Arts Council",
+   "latitude": 24.848,
+   "longitude": 67.016,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SHAHEEN-COMPLEX",
+   "stop_name": "Shaheen Complex",
+   "latitude": 24.847,
+   "longitude": 67.011,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "I-I-CHUNDRIGAR",
+   "stop_name": "I.I.Chundrigar",
+   "latitude": 24.848,
+   "longitude": 67.005,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "TOWER",
+   "stop_name": "Tower",
+   "latitude": 24.846,
+   "longitude": 66.999,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "FISHERIES",
+   "stop_name": "Fisheries",
+   "latitude": 24.842,
+   "longitude": 66.985,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DOCKYARD",
+   "stop_name": "Dockyard",
+   "latitude": 24.838,
+   "longitude": 66.977,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "POWER-HOUSE",
+   "stop_name": "Power House",
+   "latitude": 24.979,
+   "longitude": 67.046,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "UP-MOR",
+   "stop_name": "UP Mor",
+   "latitude": 24.97,
+   "longitude": 67.047,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NAGAN-CHOWRANGI",
+   "stop_name": "Nagan Chowrangi",
+   "latitude": 24.964,
+   "longitude": 67.05,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SHAFIQ-MOR",
+   "stop_name": "Shafiq Mor",
+   "latitude": 24.948,
+   "longitude": 67.064,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SOHRAB-GOTH",
+   "stop_name": "Sohrab Goth",
+   "latitude": 24.935,
+   "longitude": 67.078,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "GULSHAN-CHOWRANGI",
+   "stop_name": "Gulshan Chowrangi",
+   "latitude": 24.92,
+   "longitude": 67.093,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NIPA",
+   "stop_name": "NIPA",
+   "latitude": 24.914,
+   "longitude": 67.096,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JOHAR-MOR",
+   "stop_name": "Johar Mor",
+   "latitude": 24.918,
+   "longitude": 67.12,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "COD",
+   "stop_name": "COD",
+   "latitude": 24.904,
+   "longitude": 67.126,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SHAH-FAISAL-COLONY",
+   "stop_name": "Shah Faisal Colony",
+   "latitude": 24.883,
+   "longitude": 67.162,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SINGER-CHOWRANGI",
+   "stop_name": "Singer Chowrangi",
+   "latitude": 24.876,
+   "longitude": 67.152,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KHADDI-STOP",
+   "stop_name": "Khaddi Stop",
+   "latitude": 24.855,
+   "longitude": 67.145,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "INDUS-HOSPITAL",
+   "stop_name": "Indus Hospital",
+   "latitude": 24.832,
+   "longitude": 67.115,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SAKHI-HASAN",
+   "stop_name": "Sakhi Hasan",
+   "latitude": 24.95,
+   "longitude": 67.04,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "5-STAR-CHOWRANGI",
+   "stop_name": "5 Star Chowrangi",
+   "latitude": 24.939,
+   "longitude": 67.039,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KDA-CHOWRANGI",
+   "stop_name": "KDA Chowrangi",
+   "latitude": 24.93,
+   "longitude": 67.037,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BOARD-OFFICE",
+   "stop_name": "Board Office",
+   "latitude": 24.917,
+   "longitude": 67.03,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NAZIMABAD-EID-GAH-GROUND",
+   "stop_name": "Nazimabad Eid Gah Ground",
+   "latitude": 24.912,
+   "longitude": 67.031,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LIAQUATABAD-10-NUMBER",
+   "stop_name": "Liaquatabad 10 Number",
+   "latitude": 24.907,
+   "longitude": 67.037,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ESSA-NAGRI",
+   "stop_name": "Essa Nagri",
+   "latitude": 24.901,
+   "longitude": 67.05,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CIVIC-CENTRE",
+   "stop_name": "Civic Centre",
+   "latitude": 24.9,
+   "longitude": 67.072,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NATIONAL-STADIUM",
+   "stop_name": "National Stadium",
+   "latitude": 24.896,
+   "longitude": 67.078,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KORANGI-ROAD",
+   "stop_name": "Korangi Road",
+   "latitude": 24.853,
+   "longitude": 67.056,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KPT-INTERCHANGE",
+   "stop_name": "KPT Interchange",
+   "latitude": 24.838,
+   "longitude": 67.06,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BROOKES-CHOWRANGI",
+   "stop_name": "Brookes Chowrangi",
+   "latitude": 24.836,
+   "longitude": 67.085,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KORANGI-CROSSING",
+   "stop_name": "Korangi Crossing",
+   "latitude": 24.835,
+   "longitude": 67.098,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NASIR-JUMP",
+   "stop_name": "Nasir Jump",
+   "latitude": 24.838,
+   "longitude": 67.125,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "WATER-PUMP",
+   "stop_name": "Water Pump",
+   "latitude": 24.932,
+   "longitude": 67.068,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "AYESHA-MANZIL",
+   "stop_name": "Ayesha Manzil",
+   "latitude": 24.925,
+   "longitude": 67.056,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KARIMABAD",
+   "stop_name": "Karimabad",
+   "latitude": 24.919,
+   "longitude": 67.048,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LALOO-KHAIT",
+   "stop_name": "Laloo Khait",
+   "latitude": 24.898,
+   "longitude": 67.03,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "TEEN-HATI",
+   "stop_name": "Teen Hati",
+   "latitude": 24.889,
+   "longitude": 67.027,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JEHANGIR-ROAD",
+   "stop_name": "Jehangir Road",
+   "latitude": 24.88,
+   "longitude": 67.028,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NUMAISH",
+   "stop_name": "Numaish",
+   "latitude": 24.872,
+   "longitude": 67.033,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MOBILE-MARKET",
+   "stop_name": "Mobile Market",
+   "latitude": 24.868,
+   "longitude": 67.027,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "URDU-BAZAR",
+   "stop_name": "Urdu Bazar",
+   "latitude": 24.864,
+   "longitude": 67.022,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CIVIL-HOSPITAL",
+   "stop_name": "Civil Hospital",
+   "latitude": 24.858,
+   "longitude": 67.015,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CITY-COURT",
+   "stop_name": "City Court",
+   "latitude": 24.854,
+   "longitude": 67.012,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LIGHT-HOUSE",
+   "stop_name": "Light House",
+   "latitude": 24.852,
+   "longitude": 67.01,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BOLTON-MARKET",
+   "stop_name": "Bolton Market",
+   "latitude": 24.85,
+   "longitude": 67.007,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KEAMARI",
+   "stop_name": "Keamari",
+   "latitude": 24.825,
+   "longitude": 66.978,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "YOUSUF-GOTH",
+   "stop_name": "Yousuf Goth",
+   "latitude": 24.94,
+   "longitude": 66.957,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NAVAL-COLONY",
+   "stop_name": "Naval Colony",
+   "latitude": 24.915,
+   "longitude": 66.96,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BALDIA",
+   "stop_name": "Baldia",
+   "latitude": 24.9,
+   "longitude": 66.968,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SHER-SHAH",
+   "stop_name": "Sher Shah",
+   "latitude": 24.875,
+   "longitude": 66.976,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "GULBAI",
+   "stop_name": "Gulbai",
+   "latitude": 24.862,
+   "longitude": 66.979,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "AGRA-TAJ",
+   "stop_name": "Agra Taj",
+   "latitude": 24.856,
+   "longitude": 66.984,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DARYABAD",
+   "stop_name": "Daryabad",
+   "latitude": 24.85,
+   "longitude": 66.989,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JINNAH-BRIDGE",
+   "stop_name": "Jinnah Bridge",
+   "latitude": 24.842,
+   "longitude": 66.994,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "GULSHAN-E-HADEED",
+   "stop_name": "Gulshan e Hadeed",
+   "latitude": 24.82,
+   "longitude": 67.35,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SALAH-UDDIN-AYUBI-ROAD",
+   "stop_name": "Salah Uddin Ayubi Road",
+   "latitude": 24.823,
+   "longitude": 67.338,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ALLAH-WALI-CHOWRANGI",
+   "stop_name": "Allah Wali Chowrangi",
+   "latitude": 24.826,
+   "longitude": 67.326,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NATIONAL-HIGHWAY-5",
+   "stop_name": "National Highway 5",
+   "latitude": 24.829,
+   "longitude": 67.314,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "STEEL-MILL-MORE",
+   "stop_name": "Steel Mill More",
+   "latitude": 24.832,
+   "longitude": 67.302,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PORT-BIN-QASIM-MORE",
+   "stop_name": "Port Bin Qasim More",
+   "latitude": 24.835,
+   "longitude": 67.29,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "RAZZAKABAD",
+   "stop_name": "Razzakabad",
+   "latitude": 24.838,
+   "longitude": 67.278,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ABDULLAH-GOTH",
+   "stop_name": "Abdullah Goth",
+   "latitude": 24.84,
+   "longitude": 67.266,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CHOWKUNDI-MORE",
+   "stop_name": "Chowkundi More",
+   "latitude": 24.842,
+   "longitude": 67.254,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "FAST-UNIVERSITY",
+   "stop_name": "Fast University",
+   "latitude": 24.844,
+   "longitude": 67.242,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BHAINS-COLONY-MORE",
+   "stop_name": "Bhains Colony More",
+   "latitude": 24.845,
+   "longitude": 67.23,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MANZIL-PUMP",
+   "stop_name": "Manzil Pump",
+   "latitude": 24.846,
+   "longitude": 67.215,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "QUAIDABAD",
+   "stop_name": "Quaidabad",
+   "latitude": 24.848,
+   "longitude": 67.2,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MURGHI-KHANA",
+   "stop_name": "Murghi Khana",
+   "latitude": 24.86,
+   "longitude": 67.196,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PRINCE-ALY-BOYS-SCHOOL",
+   "stop_name": "Prince Aly Boys School",
+   "latitude": 24.866,
+   "longitude": 67.193,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NADRA-CENTER-MALIR",
+   "stop_name": "Nadra Center Malir",
+   "latitude": 24.871,
+   "longitude": 67.191,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-SESSION-COURT",
+   "stop_name": "Malir Session Court",
+   "latitude": 24.875,
+   "longitude": 67.19,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-15",
+   "stop_name": "Malir 15",
+   "latitude": 24.883,
+   "longitude": 67.188,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "FRERE-HALL",
+   "stop_name": "Frere Hall",
+   "latitude": 24.847,
+   "longitude": 67.031,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "TEEN-TALWAR",
+   "stop_name": "Teen Talwar",
+   "latitude": 24.83,
+   "longitude": 67.033,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DO-TALWAR",
+   "stop_name": "Do Talwar",
+   "latitude": 24.82,
+   "longitude": 67.037,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ABDULLAH-SHAH-GHAZI",
+   "stop_name": "Abdullah Shah Ghazi",
+   "latitude": 24.8,
+   "longitude": 67.036,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DOLMEN-MALL",
+   "stop_name": "Dolmen Mall",
+   "latitude": 24.803,
+   "longitude": 67.03,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CLOCK-TOWER-DHA",
+   "stop_name": "Clock Tower DHA",
+   "latitude": 24.807,
+   "longitude": 67.062,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "26-STREET",
+   "stop_name": "26 Street",
+   "latitude": 24.81,
+   "longitude": 67.065,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MASJID-E-AYESHA",
+   "stop_name": "Masjid-e-Ayesha",
+   "latitude": 24.82,
+   "longitude": 67.07,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "RAHAT-PARK",
+   "stop_name": "Rahat Park",
+   "latitude": 24.826,
+   "longitude": 67.075,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CBM-UNIVERSITY",
+   "stop_name": "CBM University",
+   "latitude": 24.822,
+   "longitude": 67.105,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PARCO",
+   "stop_name": "Parco",
+   "latitude": 24.815,
+   "longitude": 67.12,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "IBRAHIM-HYDERI",
+   "stop_name": "Ibrahim Hyderi",
+   "latitude": 24.796,
+   "longitude": 67.155,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MIRAN-NAKKA",
+   "stop_name": "Miran Nakka",
+   "latitude": 24.88,
+   "longitude": 66.998,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "GULISTAN-COLONY",
+   "stop_name": "Gulistan Colony",
+   "latitude": 24.872,
+   "longitude": 66.993,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BIHAR-COLONY",
+   "stop_name": "Bihar Colony",
+   "latitude": 24.865,
+   "longitude": 66.986,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BAHRIA-COMPLEX",
+   "stop_name": "Bahria Complex",
+   "latitude": 24.838,
+   "longitude": 67.001,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "M-T-KHAN-ROAD",
+   "stop_name": "M.T.Khan Road",
+   "latitude": 24.835,
+   "longitude": 67.009,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PICD",
+   "stop_name": "PICD",
+   "latitude": 24.83,
+   "longitude": 67.017,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SUBMARINE-CHOWK",
+   "stop_name": "Submarine Chowk",
+   "latitude": 24.823,
+   "longitude": 67.025,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BAHRIA-COMPLEX-3",
+   "stop_name": "Bahria Complex 3",
+   "latitude": 24.817,
+   "longitude": 67.033,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KHADDA-MARKET",
+   "stop_name": "Khadda Market",
+   "latitude": 24.81,
+   "longitude": 67.039,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BILAWAL-CHOWRANGI",
+   "stop_name": "Bilawal Chowrangi",
+   "latitude": 24.795,
+   "longitude": 67.027,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ZIAUDDIN-HOSPITAL",
+   "stop_name": "Ziauddin Hospital",
+   "latitude": 24.796,
+   "longitude": 67.02,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SHIREEN-JINNAH-COLONY",
+   "stop_name": "Shireen Jinnah Colony",
+   "latitude": 24.799,
+   "longitude": 67.013,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NADDI-KINARA",
+   "stop_name": "Naddi Kinara",
+   "latitude": 24.865,
+   "longitude": 67.238,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-MANDIR",
+   "stop_name": "Malir Mandir",
+   "latitude": 24.879,
+   "longitude": 67.189,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DAWOOD-CHOWRANGI",
+   "stop_name": "Dawood Chowrangi",
+   "latitude": 24.847,
+   "longitude": 67.18,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BABAR-MARKET",
+   "stop_name": "Babar Market",
+   "latitude": 24.847,
+   "longitude": 67.165,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LANDHI-ROAD",
+   "stop_name": "Landhi Road",
+   "latitude": 24.844,
+   "longitude": 67.148,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "QAYYUMABAD",
+   "stop_name": "Qayyumabad",
+   "latitude": 24.84,
+   "longitude": 67.07,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DEFENCE-MOR",
+   "stop_name": "Defence Mor",
+   "latitude": 24.837,
+   "longitude": 67.054,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NATIONAL-MEDICAL-CENTER",
+   "stop_name": "National Medical Center",
+   "latitude": 24.845,
+   "longitude": 67.047,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "GORA-QABRISTAN",
+   "stop_name": "Gora Qabristan",
+   "latitude": 24.852,
+   "longitude": 67.047,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JUTT-LAND",
+   "stop_name": "Jutt Land",
+   "latitude": 24.854,
+   "longitude": 67.038,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LINES-AREA",
+   "stop_name": "Lines Area",
+   "latitude": 24.854,
+   "longitude": 67.031,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ARMY-PUBLIC-SCHOOL",
+   "stop_name": "Army Public School",
+   "latitude": 24.856,
+   "longitude": 67.027,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LUCKY-STAR-SADDAR",
+   "stop_name": "Lucky Star Saddar",
+   "latitude": 24.859,
+   "longitude": 67.023,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "HAWKSBAY",
+   "stop_name": "Hawksbay",
+   "latitude": 24.85,
+   "longitude": 66.88,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MAURIPUR",
+   "stop_name": "Mauripur",
+   "latitude": 24.865,
+   "longitude": 66.945,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "CMH-MALIR-CANTT",
+   "stop_name": "CMH Malir Cantt",
+   "latitude": 24.937,
+   "longitude": 67.195,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "TANK-CHOWK",
+   "stop_name": "Tank Chowk",
+   "latitude": 24.93,
+   "longitude": 67.19,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MODEL-MOR",
+   "stop_name": "Model Mor",
+   "latitude": 24.92,
+   "longitude": 67.18,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JINNAH-AVE",
+   "stop_name": "Jinnah Ave",
+   "latitude": 24.912,
+   "longitude": 67.17,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "AIRPORT",
+   "stop_name": "Airport",
+   "latitude": 24.906,
+   "longitude": 67.16,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DHA-PHASE-1",
+   "stop_name": "DHA Phase 1",
+   "latitude": 24.833,
+   "longitude": 67.072,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BAHRIA-TOWN",
+   "stop_name": "Bahria Town",
+   "latitude": 25.025,
+   "longitude": 67.295,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DUMBA-GOTH",
+   "stop_name": "Dumba Goth",
+   "latitude": 25.008,
+   "longitude": 67.215,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "M9-TOLL-PLAZA",
+   "stop_name": "M9 Toll Plaza",
+   "latitude": 24.992,
+   "longitude": 67.175,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BAQAI-UNIVERSITY",
+   "stop_name": "Baqai University",
+   "latitude": 24.965,
+   "longitude": 67.175,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-CANTT-GATE-5",
+   "stop_name": "Malir Cantt Gate 5",
+   "latitude": 24.947,
+   "longitude": 67.19,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-CANTT-GATE-6",
+   "stop_name": "Malir Cantt Gate 6",
+   "latitude": 24.94,
+   "longitude": 67.19,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MALIR-CANTT-CHECK-POST-5",
+   "stop_name": "Malir Cantt Check Post 5",
+   "latitude": 24.948,
+   "longitude": 67.183,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "RIM-JHIM-TOWER",
+   "stop_name": "Rim Jhim Tower",
+   "latitude": 24.945,
+   "longitude": 67.165,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "SAFOORA-CHOWRANGI",
+   "stop_name": "Safoora Chowrangi",
+   "latitude": 24.94,
+   "longitude": 67.15,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MAUSAMIYAT-CHOWRANGI",
+   "stop_name": "Mausamiyat Chowrangi",
+   "latitude": 24.935,
+   "longitude": 67.138,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "KAMRAN-CHOWRANGI",
+   "stop_name": "Kamran Chowrangi",
+   "latitude": 24.93,
+   "longitude": 67.13,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DARUL-SEHAT-HOSPITAL",
+   "stop_name": "Darul Sehat Hospital",
+   "latitude": 24.924,
+   "longitude": 67.125,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JOHAR-CHOWRANGI",
+   "stop_name": "Johar Chowrangi",
+   "latitude": 24.919,
+   "longitude": 67.122,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "MILLENNIUM-MALL",
+   "stop_name": "Millennium Mall",
+   "latitude": 24.91,
+   "longitude": 67.113,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DALMIA-ROAD",
+   "stop_name": "Dalmia Road",
+   "latitude": 24.904,
+   "longitude": 67.1,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "BAHRIA-UNIVERSITY",
+   "stop_name": "Bahria University",
+   "latitude": 24.897,
+   "longitude": 67.087,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "AGA-KHAN-HOSPITAL",
+   "stop_name": "Aga Khan Hospital",
+   "latitude": 24.894,
+   "longitude": 67.073,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "LIAQUAT-NATIONAL-HOSPITAL",
+   "stop_name": "Liaquat National Hospital",
+   "latitude": 24.893,
+   "longitude": 67.068,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PIB-COLONY",
+   "stop_name": "PIB Colony",
+   "latitude": 24.89,
+   "longitude": 67.058,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JAIL-CHOWRANGI",
+   "stop_name": "Jail Chowrangi",
+   "latitude": 24.887,
+   "longitude": 67.049,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DAWOOD-ENGINEERING-UNIVERSITY",
+   "stop_name": "Dawood Engineering University",
+   "latitude": 24.884,
+   "longitude": 67.042,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "ISLAMIA-COLLEGE",
+   "stop_name": "Islamia College",
+   "latitude": 24.88,
+   "longitude": 67.038,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "PEOPLE-SECRETARIAT-CHOWRANGI",
+   "stop_name": "People Secretariat Chowrangi",
+   "latitude": 24.876,
+   "longitude": 67.035,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "JAMALI-PULL",
+   "stop_name": "Jamali Pull",
+   "latitude": 24.982,
+   "longitude": 67.142,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "NEW-SABZI-MANDI",
+   "stop_name": "New Sabzi Mandi",
+   "latitude": 24.968,
+   "longitude": 67.115,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "AL-ASIF",
+   "stop_name": "Al Asif",
+   "latitude": 24.956,
+   "longitude": 67.099,
+   "address": null,
+   "landmark": null
+  },
+  {
+   "stop_code": "DHA-CITY",
+   "stop_name": "DHA City",
+   "latitude": 25.01,
+   "longitude": 67.35,
+   "address": null,
+   "landmark": null
+  }
+ ],
+ "route_stops": [
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "KHOKHRAPAR",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "SAUDABAD-CHOWRANGI",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.95,
+   "arrival_offset_minutes": 7
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "RCD-GROUND",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 3.34,
+   "arrival_offset_minutes": 11
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "KALABOARD",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.95,
+   "arrival_offset_minutes": 17
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "MALIR-HALT",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.45,
+   "arrival_offset_minutes": 21
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "COLONY-GATE",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 10.26,
+   "arrival_offset_minutes": 34
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "NATA-KHAN-BRIDGE",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 11.98,
+   "arrival_offset_minutes": 40
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "DRIGH-ROAD-STATION",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 13.78,
+   "arrival_offset_minutes": 46
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "PAF-BASE-FAISAL",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 16.03,
+   "arrival_offset_minutes": 53
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "LAAL-KOTHI",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 18.48,
+   "arrival_offset_minutes": 62
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "KARSAZ",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 21.29,
+   "arrival_offset_minutes": 71
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "NURSERY",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 23.51,
+   "arrival_offset_minutes": 78
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "FTC",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 25.6,
+   "arrival_offset_minutes": 85
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "REGENT-PLAZA",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 27.75,
+   "arrival_offset_minutes": 93
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "METROPOLE",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 28.77,
+   "arrival_offset_minutes": 96
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "FAWWARA-CHOWK",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 29.44,
+   "arrival_offset_minutes": 98
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "ARTS-COUNCIL",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 30.11,
+   "arrival_offset_minutes": 100
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "SHAHEEN-COMPLEX",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 30.78,
+   "arrival_offset_minutes": 103
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "I-I-CHUNDRIGAR",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 31.58,
+   "arrival_offset_minutes": 105
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "TOWER",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 32.42,
+   "arrival_offset_minutes": 108
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "FISHERIES",
+   "stop_sequence": 21,
+   "distance_from_origin_km": 34.35,
+   "arrival_offset_minutes": 114
+  },
+  {
+   "route_code": "R1",
+   "direction": "outbound",
+   "stop_code": "DOCKYARD",
+   "stop_sequence": 22,
+   "distance_from_origin_km": 35.54,
+   "arrival_offset_minutes": 118
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "POWER-HOUSE",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "UP-MOR",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.31,
+   "arrival_offset_minutes": 4
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "NAGAN-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 2.26,
+   "arrival_offset_minutes": 8
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "SHAFIQ-MOR",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 5.21,
+   "arrival_offset_minutes": 17
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "SOHRAB-GOTH",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 7.84,
+   "arrival_offset_minutes": 26
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "GULSHAN-CHOWRANGI",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 10.77,
+   "arrival_offset_minutes": 36
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "NIPA",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 11.72,
+   "arrival_offset_minutes": 39
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "JOHAR-MOR",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 14.92,
+   "arrival_offset_minutes": 50
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "COD",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 17.09,
+   "arrival_offset_minutes": 57
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "DRIGH-ROAD-STATION",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 18.59,
+   "arrival_offset_minutes": 62
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "COLONY-GATE",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 22.1,
+   "arrival_offset_minutes": 74
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "SHAH-FAISAL-COLONY",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 24.73,
+   "arrival_offset_minutes": 82
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "SINGER-CHOWRANGI",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 26.38,
+   "arrival_offset_minutes": 88
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "KHADDI-STOP",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 29.56,
+   "arrival_offset_minutes": 99
+  },
+  {
+   "route_code": "R2",
+   "direction": "outbound",
+   "stop_code": "INDUS-HOSPITAL",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 34.71,
+   "arrival_offset_minutes": 116
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "POWER-HOUSE",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "UP-MOR",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.31,
+   "arrival_offset_minutes": 4
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "NAGAN-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 2.26,
+   "arrival_offset_minutes": 8
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "SAKHI-HASAN",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.67,
+   "arrival_offset_minutes": 16
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "5-STAR-CHOWRANGI",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.27,
+   "arrival_offset_minutes": 21
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "KDA-CHOWRANGI",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 7.59,
+   "arrival_offset_minutes": 25
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "BOARD-OFFICE",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 9.68,
+   "arrival_offset_minutes": 32
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "NAZIMABAD-EID-GAH-GROUND",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 10.42,
+   "arrival_offset_minutes": 35
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "LIAQUATABAD-10-NUMBER",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 11.49,
+   "arrival_offset_minutes": 38
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "ESSA-NAGRI",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 13.4,
+   "arrival_offset_minutes": 45
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "CIVIC-CENTRE",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 16.29,
+   "arrival_offset_minutes": 54
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "NATIONAL-STADIUM",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 17.26,
+   "arrival_offset_minutes": 58
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "KARSAZ",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 20.88,
+   "arrival_offset_minutes": 70
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "NURSERY",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 23.09,
+   "arrival_offset_minutes": 77
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "FTC",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 25.19,
+   "arrival_offset_minutes": 84
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "KORANGI-ROAD",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 26.55,
+   "arrival_offset_minutes": 88
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "KPT-INTERCHANGE",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 28.78,
+   "arrival_offset_minutes": 96
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "BROOKES-CHOWRANGI",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 32.07,
+   "arrival_offset_minutes": 107
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "KORANGI-CROSSING",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 33.78,
+   "arrival_offset_minutes": 113
+  },
+  {
+   "route_code": "R3",
+   "direction": "outbound",
+   "stop_code": "NASIR-JUMP",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 37.35,
+   "arrival_offset_minutes": 125
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "POWER-HOUSE",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "UP-MOR",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.31,
+   "arrival_offset_minutes": 4
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "NAGAN-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 2.26,
+   "arrival_offset_minutes": 8
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "SHAFIQ-MOR",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 5.21,
+   "arrival_offset_minutes": 17
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "SOHRAB-GOTH",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 7.84,
+   "arrival_offset_minutes": 26
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "WATER-PUMP",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 9.22,
+   "arrival_offset_minutes": 31
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "AYESHA-MANZIL",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 11.09,
+   "arrival_offset_minutes": 37
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "KARIMABAD",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 12.45,
+   "arrival_offset_minutes": 42
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "LIAQUATABAD-10-NUMBER",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 14.71,
+   "arrival_offset_minutes": 49
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "LALOO-KHAIT",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 16.3,
+   "arrival_offset_minutes": 54
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "TEEN-HATI",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 17.66,
+   "arrival_offset_minutes": 59
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "JEHANGIR-ROAD",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 18.97,
+   "arrival_offset_minutes": 63
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "NUMAISH",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 20.29,
+   "arrival_offset_minutes": 68
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "MOBILE-MARKET",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 21.27,
+   "arrival_offset_minutes": 71
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "URDU-BAZAR",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 22.15,
+   "arrival_offset_minutes": 74
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "CIVIL-HOSPITAL",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 23.41,
+   "arrival_offset_minutes": 78
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "CITY-COURT",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 24.11,
+   "arrival_offset_minutes": 80
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "LIGHT-HOUSE",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 24.5,
+   "arrival_offset_minutes": 82
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "BOLTON-MARKET",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 24.99,
+   "arrival_offset_minutes": 83
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "TOWER",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 26.18,
+   "arrival_offset_minutes": 87
+  },
+  {
+   "route_code": "R4",
+   "direction": "outbound",
+   "stop_code": "KEAMARI",
+   "stop_sequence": 21,
+   "distance_from_origin_km": 30.28,
+   "arrival_offset_minutes": 101
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "YOUSUF-GOTH",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "NAVAL-COLONY",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 3.64,
+   "arrival_offset_minutes": 12
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "BALDIA",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 6.04,
+   "arrival_offset_minutes": 20
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "SHER-SHAH",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 9.81,
+   "arrival_offset_minutes": 33
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "GULBAI",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 11.73,
+   "arrival_offset_minutes": 39
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "AGRA-TAJ",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 12.81,
+   "arrival_offset_minutes": 43
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "DARYABAD",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 13.9,
+   "arrival_offset_minutes": 46
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "JINNAH-BRIDGE",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 15.23,
+   "arrival_offset_minutes": 51
+  },
+  {
+   "route_code": "R8",
+   "direction": "outbound",
+   "stop_code": "TOWER",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 16.11,
+   "arrival_offset_minutes": 54
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "GULSHAN-E-HADEED",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "SALAH-UDDIN-AYUBI-ROAD",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.63,
+   "arrival_offset_minutes": 5
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "ALLAH-WALI-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 3.27,
+   "arrival_offset_minutes": 11
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "NATIONAL-HIGHWAY-5",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.9,
+   "arrival_offset_minutes": 16
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "STEEL-MILL-MORE",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.53,
+   "arrival_offset_minutes": 22
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "PORT-BIN-QASIM-MORE",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 8.16,
+   "arrival_offset_minutes": 27
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "RAZZAKABAD",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 9.8,
+   "arrival_offset_minutes": 33
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "ABDULLAH-GOTH",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 11.4,
+   "arrival_offset_minutes": 38
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "CHOWKUNDI-MORE",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 13.0,
+   "arrival_offset_minutes": 43
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "FAST-UNIVERSITY",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 14.6,
+   "arrival_offset_minutes": 49
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "BHAINS-COLONY-MORE",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 16.18,
+   "arrival_offset_minutes": 54
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "MANZIL-PUMP",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 18.15,
+   "arrival_offset_minutes": 61
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "QUAIDABAD",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 20.14,
+   "arrival_offset_minutes": 67
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "MURGHI-KHANA",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 21.95,
+   "arrival_offset_minutes": 73
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "PRINCE-ALY-BOYS-SCHOOL",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 22.91,
+   "arrival_offset_minutes": 76
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "NADRA-CENTER-MALIR",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 23.67,
+   "arrival_offset_minutes": 79
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "MALIR-SESSION-COURT",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 24.27,
+   "arrival_offset_minutes": 81
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "MALIR-15",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 25.45,
+   "arrival_offset_minutes": 85
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "KALABOARD",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 26.43,
+   "arrival_offset_minutes": 88
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "MALIR-HALT",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 27.93,
+   "arrival_offset_minutes": 93
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "COLONY-GATE",
+   "stop_sequence": 21,
+   "distance_from_origin_km": 31.73,
+   "arrival_offset_minutes": 106
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "NATA-KHAN-BRIDGE",
+   "stop_sequence": 22,
+   "distance_from_origin_km": 33.46,
+   "arrival_offset_minutes": 112
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "DRIGH-ROAD-STATION",
+   "stop_sequence": 23,
+   "distance_from_origin_km": 35.26,
+   "arrival_offset_minutes": 118
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "PAF-BASE-FAISAL",
+   "stop_sequence": 24,
+   "distance_from_origin_km": 37.51,
+   "arrival_offset_minutes": 125
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "LAAL-KOTHI",
+   "stop_sequence": 25,
+   "distance_from_origin_km": 39.96,
+   "arrival_offset_minutes": 133
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "KARSAZ",
+   "stop_sequence": 26,
+   "distance_from_origin_km": 42.77,
+   "arrival_offset_minutes": 143
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "NURSERY",
+   "stop_sequence": 27,
+   "distance_from_origin_km": 44.99,
+   "arrival_offset_minutes": 150
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "FTC",
+   "stop_sequence": 28,
+   "distance_from_origin_km": 47.08,
+   "arrival_offset_minutes": 157
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "REGENT-PLAZA",
+   "stop_sequence": 29,
+   "distance_from_origin_km": 49.23,
+   "arrival_offset_minutes": 164
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "METROPOLE",
+   "stop_sequence": 30,
+   "distance_from_origin_km": 50.25,
+   "arrival_offset_minutes": 167
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "FAWWARA-CHOWK",
+   "stop_sequence": 31,
+   "distance_from_origin_km": 50.92,
+   "arrival_offset_minutes": 170
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "ARTS-COUNCIL",
+   "stop_sequence": 32,
+   "distance_from_origin_km": 51.59,
+   "arrival_offset_minutes": 172
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "SHAHEEN-COMPLEX",
+   "stop_sequence": 33,
+   "distance_from_origin_km": 52.26,
+   "arrival_offset_minutes": 174
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "I-I-CHUNDRIGAR",
+   "stop_sequence": 34,
+   "distance_from_origin_km": 53.06,
+   "arrival_offset_minutes": 177
+  },
+  {
+   "route_code": "R9",
+   "direction": "outbound",
+   "stop_code": "TOWER",
+   "stop_sequence": 35,
+   "distance_from_origin_km": 53.9,
+   "arrival_offset_minutes": 180
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "NUMAISH",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "MOBILE-MARKET",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 0.98,
+   "arrival_offset_minutes": 3
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "METROPOLE",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 3.58,
+   "arrival_offset_minutes": 12
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "FRERE-HALL",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.37,
+   "arrival_offset_minutes": 15
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "TEEN-TALWAR",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.84,
+   "arrival_offset_minutes": 23
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "DO-TALWAR",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 8.38,
+   "arrival_offset_minutes": 28
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "ABDULLAH-SHAH-GHAZI",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 11.27,
+   "arrival_offset_minutes": 38
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "DOLMEN-MALL",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 12.17,
+   "arrival_offset_minutes": 41
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "CLOCK-TOWER-DHA",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 16.41,
+   "arrival_offset_minutes": 55
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "26-STREET",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 16.99,
+   "arrival_offset_minutes": 57
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "MASJID-E-AYESHA",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 18.58,
+   "arrival_offset_minutes": 62
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "RAHAT-PARK",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 19.67,
+   "arrival_offset_minutes": 66
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "KPT-INTERCHANGE",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 22.29,
+   "arrival_offset_minutes": 74
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "KORANGI-CROSSING",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 27.3,
+   "arrival_offset_minutes": 91
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "CBM-UNIVERSITY",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 29.39,
+   "arrival_offset_minutes": 98
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "PARCO",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 31.6,
+   "arrival_offset_minutes": 105
+  },
+  {
+   "route_code": "R10",
+   "direction": "outbound",
+   "stop_code": "IBRAHIM-HYDERI",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 36.95,
+   "arrival_offset_minutes": 123
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "MIRAN-NAKKA",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "GULISTAN-COLONY",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.33,
+   "arrival_offset_minutes": 4
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "BIHAR-COLONY",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 2.7,
+   "arrival_offset_minutes": 9
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "AGRA-TAJ",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.02,
+   "arrival_offset_minutes": 13
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "DARYABAD",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 5.11,
+   "arrival_offset_minutes": 17
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "JINNAH-BRIDGE",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 6.44,
+   "arrival_offset_minutes": 21
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-COMPLEX",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 7.52,
+   "arrival_offset_minutes": 25
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "M-T-KHAN-ROAD",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 8.66,
+   "arrival_offset_minutes": 29
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "PICD",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 9.93,
+   "arrival_offset_minutes": 33
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "SUBMARINE-CHOWK",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 11.39,
+   "arrival_offset_minutes": 38
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-COMPLEX-3",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 12.75,
+   "arrival_offset_minutes": 43
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "KHADDA-MARKET",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 14.04,
+   "arrival_offset_minutes": 47
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "ABDULLAH-SHAH-GHAZI",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 15.53,
+   "arrival_offset_minutes": 52
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "BILAWAL-CHOWRANGI",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 16.92,
+   "arrival_offset_minutes": 56
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "ZIAUDDIN-HOSPITAL",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 17.85,
+   "arrival_offset_minutes": 59
+  },
+  {
+   "route_code": "R11",
+   "direction": "outbound",
+   "stop_code": "SHIREEN-JINNAH-COLONY",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 18.86,
+   "arrival_offset_minutes": 63
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "NADDI-KINARA",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "KHOKHRAPAR",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.85,
+   "arrival_offset_minutes": 6
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "SAUDABAD-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 3.8,
+   "arrival_offset_minutes": 13
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "RCD-GROUND",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 5.19,
+   "arrival_offset_minutes": 17
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "KALABOARD",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.8,
+   "arrival_offset_minutes": 23
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "MALIR-15",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 7.78,
+   "arrival_offset_minutes": 26
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "MALIR-MANDIR",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 8.37,
+   "arrival_offset_minutes": 28
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "MALIR-SESSION-COURT",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 8.96,
+   "arrival_offset_minutes": 30
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "MURGHI-KHANA",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 11.27,
+   "arrival_offset_minutes": 38
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "QUAIDABAD",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 13.08,
+   "arrival_offset_minutes": 44
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "DAWOOD-CHOWRANGI",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 15.71,
+   "arrival_offset_minutes": 52
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "BABAR-MARKET",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 17.68,
+   "arrival_offset_minutes": 59
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "LANDHI-ROAD",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 19.95,
+   "arrival_offset_minutes": 66
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "NASIR-JUMP",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 23.09,
+   "arrival_offset_minutes": 77
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "INDUS-HOSPITAL",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 24.66,
+   "arrival_offset_minutes": 82
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "KORANGI-CROSSING",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 26.93,
+   "arrival_offset_minutes": 90
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "QAYYUMABAD",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 30.68,
+   "arrival_offset_minutes": 102
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "DEFENCE-MOR",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 32.82,
+   "arrival_offset_minutes": 109
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "NATIONAL-MEDICAL-CENTER",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 34.3,
+   "arrival_offset_minutes": 114
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "GORA-QABRISTAN",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 35.31,
+   "arrival_offset_minutes": 118
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "FTC",
+   "stop_sequence": 21,
+   "distance_from_origin_km": 36.33,
+   "arrival_offset_minutes": 121
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "JUTT-LAND",
+   "stop_sequence": 22,
+   "distance_from_origin_km": 37.83,
+   "arrival_offset_minutes": 126
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "LINES-AREA",
+   "stop_sequence": 23,
+   "distance_from_origin_km": 38.74,
+   "arrival_offset_minutes": 129
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "ARMY-PUBLIC-SCHOOL",
+   "stop_sequence": 24,
+   "distance_from_origin_km": 39.34,
+   "arrival_offset_minutes": 131
+  },
+  {
+   "route_code": "R12",
+   "direction": "outbound",
+   "stop_code": "LUCKY-STAR-SADDAR",
+   "stop_sequence": 25,
+   "distance_from_origin_km": 40.02,
+   "arrival_offset_minutes": 133
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "HAWKSBAY",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "MAURIPUR",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 8.8,
+   "arrival_offset_minutes": 29
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "GULBAI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 13.28,
+   "arrival_offset_minutes": 44
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "AGRA-TAJ",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 14.36,
+   "arrival_offset_minutes": 48
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "DARYABAD",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 15.45,
+   "arrival_offset_minutes": 52
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "JINNAH-BRIDGE",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 16.78,
+   "arrival_offset_minutes": 56
+  },
+  {
+   "route_code": "R13",
+   "direction": "outbound",
+   "stop_code": "TOWER",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 17.66,
+   "arrival_offset_minutes": 59
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "CMH-MALIR-CANTT",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "TANK-CHOWK",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 1.21,
+   "arrival_offset_minutes": 4
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "MODEL-MOR",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 3.16,
+   "arrival_offset_minutes": 11
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "JINNAH-AVE",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 4.91,
+   "arrival_offset_minutes": 16
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "AIRPORT",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 6.48,
+   "arrival_offset_minutes": 22
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "COLONY-GATE",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 7.56,
+   "arrival_offset_minutes": 25
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "NATA-KHAN-BRIDGE",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 9.29,
+   "arrival_offset_minutes": 31
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "DRIGH-ROAD-STATION",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 11.09,
+   "arrival_offset_minutes": 37
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "PAF-BASE-FAISAL",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 13.34,
+   "arrival_offset_minutes": 44
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "LAAL-KOTHI",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 15.79,
+   "arrival_offset_minutes": 53
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "KARSAZ",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 18.6,
+   "arrival_offset_minutes": 62
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "NURSERY",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 20.81,
+   "arrival_offset_minutes": 69
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "FTC",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 22.91,
+   "arrival_offset_minutes": 76
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "KORANGI-ROAD",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 24.27,
+   "arrival_offset_minutes": 81
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "DHA-PHASE-1",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 27.84,
+   "arrival_offset_minutes": 93
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "MASJID-E-AYESHA",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 29.74,
+   "arrival_offset_minutes": 99
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "CLOCK-TOWER-DHA",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 31.89,
+   "arrival_offset_minutes": 106
+  },
+  {
+   "route_code": "EV-1",
+   "direction": "outbound",
+   "stop_code": "DOLMEN-MALL",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 36.13,
+   "arrival_offset_minutes": 120
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-TOWN",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "DUMBA-GOTH",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 10.76,
+   "arrival_offset_minutes": 36
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "M9-TOLL-PLAZA",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 16.49,
+   "arrival_offset_minutes": 55
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "BAQAI-UNIVERSITY",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 20.39,
+   "arrival_offset_minutes": 68
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "MALIR-CANTT-GATE-5",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 23.66,
+   "arrival_offset_minutes": 79
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "MALIR-CANTT-GATE-6",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 24.67,
+   "arrival_offset_minutes": 82
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "TANK-CHOWK",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 26.11,
+   "arrival_offset_minutes": 87
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "MODEL-MOR",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 28.06,
+   "arrival_offset_minutes": 94
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "JINNAH-AVE",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 29.81,
+   "arrival_offset_minutes": 99
+  },
+  {
+   "route_code": "EV-2",
+   "direction": "outbound",
+   "stop_code": "MALIR-HALT",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 33.05,
+   "arrival_offset_minutes": 110
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "MALIR-CANTT-CHECK-POST-5",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "RIM-JHIM-TOWER",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 2.4,
+   "arrival_offset_minutes": 8
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "SAFOORA-CHOWRANGI",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 4.49,
+   "arrival_offset_minutes": 15
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "MAUSAMIYAT-CHOWRANGI",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 6.22,
+   "arrival_offset_minutes": 21
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "KAMRAN-CHOWRANGI",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 7.5,
+   "arrival_offset_minutes": 25
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "DARUL-SEHAT-HOSPITAL",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 8.59,
+   "arrival_offset_minutes": 29
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "JOHAR-CHOWRANGI",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 9.41,
+   "arrival_offset_minutes": 31
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "JOHAR-MOR",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 9.71,
+   "arrival_offset_minutes": 32
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "MILLENNIUM-MALL",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 11.18,
+   "arrival_offset_minutes": 37
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "DALMIA-ROAD",
+   "stop_sequence": 10,
+   "distance_from_origin_km": 13.1,
+   "arrival_offset_minutes": 44
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-UNIVERSITY",
+   "stop_sequence": 11,
+   "distance_from_origin_km": 15.08,
+   "arrival_offset_minutes": 50
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "NATIONAL-STADIUM",
+   "stop_sequence": 12,
+   "distance_from_origin_km": 16.27,
+   "arrival_offset_minutes": 54
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "AGA-KHAN-HOSPITAL",
+   "stop_sequence": 13,
+   "distance_from_origin_km": 16.98,
+   "arrival_offset_minutes": 57
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "LIAQUAT-NATIONAL-HOSPITAL",
+   "stop_sequence": 14,
+   "distance_from_origin_km": 17.66,
+   "arrival_offset_minutes": 59
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "PIB-COLONY",
+   "stop_sequence": 15,
+   "distance_from_origin_km": 19.04,
+   "arrival_offset_minutes": 63
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "JAIL-CHOWRANGI",
+   "stop_sequence": 16,
+   "distance_from_origin_km": 20.29,
+   "arrival_offset_minutes": 68
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "DAWOOD-ENGINEERING-UNIVERSITY",
+   "stop_sequence": 17,
+   "distance_from_origin_km": 21.31,
+   "arrival_offset_minutes": 71
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "ISLAMIA-COLLEGE",
+   "stop_sequence": 18,
+   "distance_from_origin_km": 22.09,
+   "arrival_offset_minutes": 74
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "PEOPLE-SECRETARIAT-CHOWRANGI",
+   "stop_sequence": 19,
+   "distance_from_origin_km": 22.79,
+   "arrival_offset_minutes": 76
+  },
+  {
+   "route_code": "EV-3",
+   "direction": "outbound",
+   "stop_code": "NUMAISH",
+   "stop_sequence": 20,
+   "distance_from_origin_km": 23.42,
+   "arrival_offset_minutes": 78
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-TOWN",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "DUMBA-GOTH",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 10.76,
+   "arrival_offset_minutes": 36
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "M9-TOLL-PLAZA",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 16.49,
+   "arrival_offset_minutes": 55
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "JAMALI-PULL",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 21.05,
+   "arrival_offset_minutes": 70
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "NEW-SABZI-MANDI",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 25.13,
+   "arrival_offset_minutes": 84
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "AL-ASIF",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 27.85,
+   "arrival_offset_minutes": 93
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "SOHRAB-GOTH",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 31.95,
+   "arrival_offset_minutes": 106
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "WATER-PUMP",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 33.33,
+   "arrival_offset_minutes": 111
+  },
+  {
+   "route_code": "EV-4",
+   "direction": "outbound",
+   "stop_code": "AYESHA-MANZIL",
+   "stop_sequence": 9,
+   "distance_from_origin_km": 35.2,
+   "arrival_offset_minutes": 117
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "DHA-CITY",
+   "stop_sequence": 1,
+   "distance_from_origin_km": 0.0,
+   "arrival_offset_minutes": 0
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "BAHRIA-TOWN",
+   "stop_sequence": 2,
+   "distance_from_origin_km": 7.52,
+   "arrival_offset_minutes": 25
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "DUMBA-GOTH",
+   "stop_sequence": 3,
+   "distance_from_origin_km": 18.29,
+   "arrival_offset_minutes": 61
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "M9-TOLL-PLAZA",
+   "stop_sequence": 4,
+   "distance_from_origin_km": 24.02,
+   "arrival_offset_minutes": 80
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "JAMALI-PULL",
+   "stop_sequence": 5,
+   "distance_from_origin_km": 28.57,
+   "arrival_offset_minutes": 95
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "NEW-SABZI-MANDI",
+   "stop_sequence": 6,
+   "distance_from_origin_km": 32.65,
+   "arrival_offset_minutes": 109
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "AL-ASIF",
+   "stop_sequence": 7,
+   "distance_from_origin_km": 35.37,
+   "arrival_offset_minutes": 118
+  },
+  {
+   "route_code": "EV-5",
+   "direction": "outbound",
+   "stop_code": "SOHRAB-GOTH",
+   "stop_sequence": 8,
+   "distance_from_origin_km": 39.47,
+   "arrival_offset_minutes": 132
+  }
+ ],
+ "headway_minutes": 15,
+ "first_departure": "07:00",
+ "last_departure": "22:00",
+ "fares": [
+  {
+   "fare_type": "Up to 15 km",
+   "amount": "80.00"
+  },
+  {
+   "fare_type": "Above 15 km",
+   "amount": "120.00"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+route_code,direction,stop_code,stop_sequence,distance_from_origin_km,scheduled_travel_minutes_from_previous_stop,arrival_offset_minutes,departure_offset_minutes
+EXAMPLE-1,outbound,EXAMPLE-S1,1,0,0,0,0
